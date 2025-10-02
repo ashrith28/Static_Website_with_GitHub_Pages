@@ -25,3 +25,7 @@ Deploy a simple static website using GitHub Pages.
 - Deleting the repo = website no longer works.
 - Default file that loads is `index.html`.
 - You can attach a custom domain if needed.
+
+# screenshots
+
+<img width="1920" height="1032" alt="Screenshot 2025-10-02 193428" src="https://github.com/user-attachments/assets/d9a6ef4f-ed27-4740-820a-6a8c63b00fcc" />
